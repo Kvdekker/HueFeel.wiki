@@ -6,4 +6,5 @@ At HueFeel, our core mission is to bring people closer together, fostering meani
 
 With HueFeel, you don't just wear a necklace; you wear a symbol of love and commitment. It's a promise that no matter where life takes you, your loved one is right there with you, together, forever, always.
 
-![huefeel conceptual model](https://github.com/Kvdekker/HueFeel/assets/96053886/761905f7-3987-484f-a1c0-607f6f20696b width="200" height="400")
+<img src="https://github.com/Kvdekker/HueFeel/assets/96053886/22b4057c-68bc-4f4e-be8e-0a061c5a1020" width="600" height="600">
+
