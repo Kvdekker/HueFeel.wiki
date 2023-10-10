@@ -1,0 +1,7 @@
+## Digital
+
+## Physical
+
+## Natural
+
+## Contextual
