@@ -236,6 +236,12 @@ After saving your code, click on the right-facing arrow and upload your code to 
 
 Congratulations! Now you have to working HueFeel prototype devices!
 
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/78279030-eaf4-4adb-bae8-e2af36148c5a)
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/7daa77ed-670f-4f2d-85b3-b4e23b734e5a)
+
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/75dd1cf5-c0e0-4b01-a073-c77961113b66)
+
+
 ## Complications
 I didn't manage to get my other Arduino board working. I was using a USB hub. This caused everything connected to my USB hub to be recognized as a single COM port. I resolved this issue by removing my USB hub and plugging the cables directly into my PC – one into the USB-C port and the other into the USB port.
 
