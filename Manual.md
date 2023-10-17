@@ -4,8 +4,14 @@ In this manual, you will build a part of the HueFeel necklace: changing the rgb 
 ## Hardware
 Make sure you have the following parts:
 
-1. 2x [NodeMCU Arduino Board, ESP8266.](https://www.otronic.nl/nl/nodemcu-esp8266-v3-4mb-development-board-wifi.html?source=googlebase&gclid=Cj0KCQjw4bipBhCyARIsAFsieCzLB2D5S0M5kh25F6GdABNLL5-ESBBywYi1PQk6ToDH7I5BpjtgvKAaAumiEALw_wcB)
+1. 2x [NodeMCU Arduino Board, ESP8266.](https://www.otronic.nl/nl/nodemcu-esp8266-v3-4mb-development-board-wifi.html?source=googlebase&gclid=Cj0KCQjw4bipBhCyARIsAFsieCzLB2D5S0M5kh25F6GdABNLL5-ESBBywYi1PQk6ToDH7I5BpjtgvKAaAumiEALw_wcB) 
+
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/29c03c44-3d5c-4095-8ace-1dfde97b6f0a)
+
 2. 2x [A RGB LED strip](https://nl.aliexpress.com/item/32805117272.html?src=google&src=google&albch=shopping&acnt=494-037-6276&slnk=&plac=&mtctp=&albbt=Google_7_shopping&albagn=888888&isSmbAutoCall=false&needSmbHouyi=false&albcp=19215243779&albag=&trgt=&crea=nl32805117272&netw=x&device=c&albpg=&albpd=nl32805117272&gad=1&gclid=Cj0KCQjw4bipBhCyARIsAFsieCzkIkzBwLS25XL4PkL3WvwVaRBT4SJ4Hhp77GuriNwJ4u2_ABs0hGsaAi6aEALw_wcB&gclsrc=aw.ds&aff_fcid=cebd1e32de2d41eb915edac53a1666f0-1697534692212-08257-UneMJZVf&aff_fsk=UneMJZVf&aff_platform=aaf&sk=UneMJZVf&aff_trace_key=cebd1e32de2d41eb915edac53a1666f0-1697534692212-08257-UneMJZVf&terminal_id=740ea1866c494eadbfa67ac3ff1a2697&afSmartRedirect=y)
+
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/98ba42f8-5532-440e-9c61-15605359b858)
+
 3. [Arduino IDE](https://www.arduino.cc/en/software)
 4. A stable Wifi connection
 
@@ -110,7 +116,25 @@ Next go to:
 #define WIFI_SSID 
 #define WIFI_PASS
 ```
-Here, enter your WiFi username and password between the quotation marks.
+Here, enter your WiFi username and password within the code.
+
+Return to your other tab, which is named 'adafruit_14_neopixel.ino. 
+
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/5e4b1933-8a54-4014-8fe0-684c73757045)
+
+
+Connect the wires of your RGB ledstrip to your arduino board:
+
+* Wire from 5V to 3.3V
+* Middle wire (Din) to D5*
+* GND wire to GND
+
+**WIRES MAY HAVE DIFFERENT COLORS**
+**DUBBLE CHECK BEFORE POWERING YOUR ARDUINO**
+
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/5a3ff90e-4527-4931-8c41-ffeb23f465d4)
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/4d4ad51d-1797-4e7c-8ad9-1821612deaef)
+
 
 ## Complications
 I didn't manage to get my other Arduino board working. I was using a USB hub. This caused everything connected to my USB hub to be recognized as a single COM port. I resolved this issue by removing my USB hub and plugging the cables directly into my PC – one into the USB-C port and the other into the USB port.
@@ -118,3 +142,9 @@ I didn't manage to get my other Arduino board working. I was using a USB hub. Th
 I made a mistake at the beginning by not starting a new sketch and saved my work. This caused my personal work to disappear in an instant.
 
 I couldn't find where to paste my personal key and Wi-Fi password. I put on my glasses because I'm visually impaired and saw a tab right next to the tab I'm working in, which is named Config.h.
+
+It was hard to make this work. I had copied the original Adafruitio neopixel code and hardcoded it to make it work. I had many problems understanding how the code works. After staring at my screen for half an hour and trying things like adding different new class names, i manage to make it work by CDCDS
+
+It's possible that you are connected to a 5GHz network, like me, which unfortunately doesn't work for this setup. A 5GHz network is a faster but shorter-range wireless network compared to the 2.4GHz network, often used for high-data activities like streaming and gaming. To bypass this, you can create a hotspot on your phone. Don't forget to re-enter your WiFi name and password in this case.
+
+If your Arduino has started smoking, your Arduino is probably broken. I accidentally burned a module by reversing two wires of my LED strip because I wasn't paying attention. Always wait to plug in your Arduino until you've double-checked that all wires are in the correct positions. Except if you need to build a fire.
