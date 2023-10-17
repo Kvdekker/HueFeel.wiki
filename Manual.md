@@ -118,11 +118,79 @@ Next go to:
 ```
 Here, enter your WiFi username and password within the code.
 
-Return to your other tab, which is named 'adafruit_14_neopixel.ino. 
+Return to your other tab, which is named 'adafruit_14_neopixel.ino and change the PIXEL_PIN to D5 and PIXEL_count to 4. We have our RGB Ledstrip connectetd to D5 and will be using 4 leds.
+
+```javascript
+#define PIXEL_PIN D5
+#define PIXEL_COUNT 4
+```
 
 ![image](https://github.com/Kvdekker/HueFeel/assets/96053886/5e4b1933-8a54-4014-8fe0-684c73757045)
 
+Scroll down to "Set up the color feed" on line 30 and change it to:
 
+```javascript
+AdafruitIO_Feed *led1 = io.feed("HueFeelLED");
+AdafruitIO_Feed *led2 = io.feed("HueFeelLED2");
+AdafruitIO_Feed *led3 = io.feed("HueFeelLED3");
+AdafruitIO_Feed *led4 = io.feed("HueFeelLED4");
+```
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/3f79669f-084a-41dd-9222-8f534b7ec8e8)
+
+Next, go to line 53 (color->onMessage) and change it to:
+
+```javascript
+AdafruitIO_Feed *led1 = io.feed("HueFeelLED");
+AdafruitIO_Feed *led2 = io.feed("HueFeelLED2");
+AdafruitIO_Feed *led3 = io.feed("HueFeelLED3");
+AdafruitIO_Feed *led4 = io.feed("HueFeelLED4");
+```
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/9502f27d-002a-46d2-b0c2-4023afc9aa3f)
+
+Go to line 67, just below Serial.printIN(io.statusText()); and change the code to:
+```javascript
+led1->get();
+led2->get();
+led3->get();
+led4->get();
+```
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/d7f9bc3e-67db-4a16-882e-5d23781ab8ee)
+
+Last but not least, scroll down to line 89 named Void handleMessage and change the code to:
+```javascript
+void handleMessage(AdafruitIO_Data *data) {
+  // Get the feed name to determine which LED to update
+  String feedName = data->feedName();
+
+  // Print the received color and feed name
+  Serial.print("Received HEX for ");
+  Serial.print(feedName);
+  Serial.print(": ");
+  Serial.println(data->value());
+
+  // Convert the received color to a NeoPixel color
+  long color = data->toNeoPixel();
+
+  // Determine which LED to update based on the feed name
+  if (feedName == "HueFeelLED") {
+    pixels.setPixelColor(0, color);
+  } else if (feedName == "HueFeelLED2") {
+    pixels.setPixelColor(1, color);
+  } else if (feedName == "HueFeelLED3") {
+    pixels.setPixelColor(2, color);
+  } else if (feedName == "HueFeelLED4") {
+    pixels.setPixelColor(3, color);
+  }
+
+  // Update the NeoPixel display
+  pixels.show();
+}
+```
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/10321e7d-0274-4f63-8849-42771a2aa3ac)
+
+We have transformed the original Adafruit NeoPixel code into a custom, hardcoded version that enables the colors to be changed through your Adafruit IO dashboard.
+
+## Step 5: connect your Arduino board
 Connect the wires of your RGB ledstrip to your arduino board:
 
 * Wire from 5V to 3.3V
@@ -135,6 +203,22 @@ Connect the wires of your RGB ledstrip to your arduino board:
 ![image](https://github.com/Kvdekker/HueFeel/assets/96053886/5a3ff90e-4527-4931-8c41-ffeb23f465d4)
 ![image](https://github.com/Kvdekker/HueFeel/assets/96053886/4d4ad51d-1797-4e7c-8ad9-1821612deaef)
 
+Plug in 1 of your Arduino boards to the same USB port that you used for installing your Arduino board.
+On top of your screen you should see:
+
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/316e87c5-ce7c-46a9-953e-e86f1047effc)
+
+After saving your code, click on the right-facing arrow. This action uploads your code to the Arduino kit.
+
+On the bottom of your screen you should see this after uploading:
+
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/7ebd9bd5-e87f-4c68-8976-1991780d1851)
+
+Now, go to your Adafruit dashboard and modify the colors on the color pickers. If everything is working correctly, you should see the individual colors changing one by one. 
+
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/df6d0b9b-00cf-4641-94d4-9f51f6871653)
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/7075e838-d777-4bd3-9383-68657fe6b54e)
+
 
 ## Complications
 I didn't manage to get my other Arduino board working. I was using a USB hub. This caused everything connected to my USB hub to be recognized as a single COM port. I resolved this issue by removing my USB hub and plugging the cables directly into my PC – one into the USB-C port and the other into the USB port.
@@ -143,7 +227,11 @@ I made a mistake at the beginning by not starting a new sketch and saved my work
 
 I couldn't find where to paste my personal key and Wi-Fi password. I put on my glasses because I'm visually impaired and saw a tab right next to the tab I'm working in, which is named Config.h.
 
-It was hard to make this work. I had copied the original Adafruitio neopixel code and hardcoded it to make it work. I had many problems understanding how the code works. After staring at my screen for half an hour and trying things like adding different new class names, i manage to make it work by CDCDS
+Making this code work was a bit challenging for me. I copied the original Adafruit IO NeoPixel code and hard-coded it to make it function properly. I encountered several difficulties in comprehending how the code functioned. After staring at my screen for about half an hour and attempting various adjustments, such as adding distinct class names and seeking assistance from ChatGPT, I eventually succeeded in getting it to work by altering the `handleMessage` function to individually change the pixels apart from one another.
+
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/43c6c5e2-3c80-4d7d-81e4-d9687c9af818)
+to
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/97fd61fc-c56d-4e09-8f0f-c03dd91d6c1c)
 
 It's possible that you are connected to a 5GHz network, like me, which unfortunately doesn't work for this setup. A 5GHz network is a faster but shorter-range wireless network compared to the 2.4GHz network, often used for high-data activities like streaming and gaming. To bypass this, you can create a hotspot on your phone. Don't forget to re-enter your WiFi name and password in this case.
 
