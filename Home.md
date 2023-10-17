@@ -1,5 +1,7 @@
-# Manual to Building HueFeel: Bridging Hearts with Technology
 
+![Asset 3](https://github.com/Kvdekker/HueFeel/assets/96053886/2f6689b3-a9e2-442d-adfa-bb413ce4a61d)
+
+# Manual to Building HueFeel: Bridging Hearts with Technology
 Welcome to the developer's manual for HueFeel, the groundbreaking Internet of Things (IoT) accessory designed to bring loved ones closer, regardless of the distance. This guide is your key to understanding and creating the technology that powers this innovative and heartwarming device.
 
 ## Introduction
@@ -24,4 +26,6 @@ Join us in the journey of creating technology that strengthens bonds and builds 
 
 Now, let's embark on this heartwarming technological journey, where every touch brings loved ones closer.
 
-[Get Started: Link to the first section of the developer's manual]
+[Lets get started!](https://github.com/Kvdekker/HueFeel/wiki/Manual)
+
+![huefeel CONCEPT](https://github.com/Kvdekker/HueFeel/assets/96053886/8de74107-f270-480f-9314-4ea2d04c0e93)
