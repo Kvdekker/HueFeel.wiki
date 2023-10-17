@@ -1,5 +1,5 @@
 # Manual
-In this manual, you will build a part of the HueFeel necklace: changing the rgb colors through internet. There are a couple things we be needing to build HueFeel.
+In this manual, you will build a part of the HueFeel necklace: changing the rgb colors through internet. There are a couple things we be needing to build HueFeel. This guide is meant for Windows users. We **won't** be providing a Mac tutorial.
 
 ## Hardware
 Make sure you have the following parts:
@@ -9,6 +9,6 @@ Make sure you have the following parts:
 3. [Arduino IDE](https://www.arduino.cc/en/software)
 4. A stable Wifi connection
 
-If you have all the parts, we are going to get started.
-
+We assume that you have correctly installed the Arduino board. If you dont, follow this [tutorial](https://randomnerdtutorials.com/how-to-install-esp8266-board-arduino-ide/). Once you have all the components ready, we will get started.
 ## Step 1: Install your Arduino Boards
+Open Arduino IDE.
