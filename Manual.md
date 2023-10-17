@@ -9,6 +9,27 @@ Make sure you have the following parts:
 3. [Arduino IDE](https://www.arduino.cc/en/software)
 4. A stable Wifi connection
 
-We assume that you have correctly installed the Arduino board. If you dont, follow this [tutorial](https://randomnerdtutorials.com/how-to-install-esp8266-board-arduino-ide/). Once you have all the components ready, we will get started.
-## Step 1: Install your Arduino Boards
-Open Arduino IDE.
+We assume that you have correctly installed the Arduino board. If you dont, follow [this tutorial](https://randomnerdtutorials.com/how-to-install-esp8266-board-arduino-ide/). Make sure you installed both of the arduino boards. Once you have all the components ready, we will get started.
+
+## Step 1: Install your Arduino Libraries
+Open Arduino IDE and click on new sketch. This makes sure that you work from a new file. 
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/6a6d4298-eb7f-4836-8612-d93d71d8c613)
+
+Next, click on Tools -> Manage Libraries.
+
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/141d8bf5-23c3-42fe-bdc4-d33168af14cf)
+
+At the top, under Library Manager, search for 'Adafruit IO Arduino.' You will see a list of various libraries. Find the one you have entered.
+
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/c105af69-f37f-4fff-911c-ab2113d1bfe9)
+
+Click on Install, and after that, click on Install All. This will install the correct library that you can use for your self-made HueFeel!
+
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/4b4d69e8-1075-4995-a272-31fe6ebe4818)
+
+Go to the notification icon at the bottom right and click on it. If it says 'Successfully installed library Adafruit IO Arduino:4.2.7,' then it has been installed successfully.
+
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/9ba516a5-ec48-4a25-a774-23365557fd76)
+
+## Complications
+I made a mistake at the beginning by not starting a new sketch and saved my work. This caused my personal work to disappear in an instant.
