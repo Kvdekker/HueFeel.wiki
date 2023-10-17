@@ -97,6 +97,20 @@ Return to your Arduino IDE file that you opened in step 1. Click on "File" -> "E
 
 ![image](https://github.com/Kvdekker/HueFeel/assets/96053886/2c3da813-87d9-4d0b-b0d9-d4219344604d)
 
+With this code, we will connect your LEDs to the dashboard you created earlier, where your color picker is ready for use.
+
+Now, click on the tab at the top called 'config.h.' Here, you will paste the username and key you copied from your dashboard. Replace the code below with the credentials you copied.
+
+```javascript
+#define IO_USERNAME
+#define IO_KEY
+```
+Next go to:
+```javascript
+#define WIFI_SSID 
+#define WIFI_PASS
+```
+Here, enter your WiFi username and password between the quotation marks.
 
 ## Complications
 I didn't manage to get my other Arduino board working. I was using a USB hub. This caused everything connected to my USB hub to be recognized as a single COM port. I resolved this issue by removing my USB hub and plugging the cables directly into my PC – one into the USB-C port and the other into the USB port.
