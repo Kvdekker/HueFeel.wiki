@@ -219,6 +219,22 @@ Now, go to your Adafruit dashboard and modify the colors on the color pickers. I
 ![image](https://github.com/Kvdekker/HueFeel/assets/96053886/df6d0b9b-00cf-4641-94d4-9f51f6871653)
 ![image](https://github.com/Kvdekker/HueFeel/assets/96053886/7075e838-d777-4bd3-9383-68657fe6b54e)
 
+Congratulations! Your first HueFeel is all set for use. Now, we only need to prepare the second HueFeel.
+
+## Step 6: Setting up the second Huefeel
+Repeat everything from step 2, but keep the following in mind:
+
+1. When creating a new dashboard, make sure to name it HueFeel2 to distinguish it from the first device.
+2. When creating new feeds, use the names HueFeelLED5, HueFeelLED6, HueFeelLED7, and HueFeelLED8 instead of the numbers used for the first HueFeel. This distinguishes the LEDs of the second HueFeel from the first one.
+3. Change the block titles of your color pickers to match the numbers used when creating the feeds. This makes it clear that these are the LEDs for the second HueFeel.
+4. When modifying the code in the Arduino IDE, remember to update the numbers to match the names you've given to your new dashboard and feeds like this:
+
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/aae1a962-8bbf-418c-9e91-f03618b15ce3)
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/788dca31-bfbc-4745-8e79-8506ccc0c087)
+
+After saving your code, click on the right-facing arrow and upload your code to your second Arduino board.
+
+Congratulations! Now you have to working HueFeel prototype devices!
 
 ## Complications
 I didn't manage to get my other Arduino board working. I was using a USB hub. This caused everything connected to my USB hub to be recognized as a single COM port. I resolved this issue by removing my USB hub and plugging the cables directly into my PC – one into the USB-C port and the other into the USB port.
