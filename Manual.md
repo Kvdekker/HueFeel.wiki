@@ -241,6 +241,7 @@ Congratulations! Now you have to working HueFeel prototype devices!
 
 ![image](https://github.com/Kvdekker/HueFeel/assets/96053886/75dd1cf5-c0e0-4b01-a073-c77961113b66)
 
+[Used sources](https://github.com/Kvdekker/HueFeel/wiki/Used-sources)
 
 ## Complications
 I didn't manage to get my other Arduino board working. I was using a USB hub. This caused everything connected to my USB hub to be recognized as a single COM port. I resolved this issue by removing my USB hub and plugging the cables directly into my PC – one into the USB-C port and the other into the USB port.
@@ -249,7 +250,7 @@ I made a mistake at the beginning by not starting a new sketch and saved my work
 
 I couldn't find where to paste my personal key and Wi-Fi password. I put on my glasses because I'm visually impaired and saw a tab right next to the tab I'm working in, which is named Config.h.
 
-Making this code work was a bit challenging for me. I copied the original Adafruit IO NeoPixel code and hard-coded it to make it function properly. I encountered several difficulties in comprehending how the code functioned. After staring at my screen for about half an hour and attempting various adjustments, such as adding distinct class names and seeking assistance from ChatGPT, I eventually succeeded in getting it to work by altering the `handleMessage` function to individually change the pixels apart from one another.
+Making this code work was a bit challenging for me. I copied the original Adafruit IO NeoPixel code and hard-coded it to make it function properly. I encountered several difficulties in comprehending how the code functioned. After staring at my screen for about an hour and attempting various adjustments, such as adding distinct class names and seeking assistance from ChatGPT, I eventually succeeded in getting it to work by altering the `handleMessage` function to individually change the pixels apart from one another.
 
 ![image](https://github.com/Kvdekker/HueFeel/assets/96053886/43c6c5e2-3c80-4d7d-81e4-d9687c9af818)
 to
@@ -258,3 +259,8 @@ to
 It's possible that you are connected to a 5GHz network, like me, which unfortunately doesn't work for this setup. A 5GHz network is a faster but shorter-range wireless network compared to the 2.4GHz network, often used for high-data activities like streaming and gaming. To bypass this, you can create a hotspot on your phone. Don't forget to re-enter your WiFi name and password in this case.
 
 If your Arduino has started smoking, your Arduino is probably broken. I accidentally burned a module by reversing two wires of my LED strip because I wasn't paying attention. Always wait to plug in your Arduino until you've double-checked that all wires are in the correct positions. Except if you need to build a fire.
+
+Another error I encountered:
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/15016dd3-f7a4-4ae8-93a3-3b6cf98777ae)
+
+I encountered this error multiple times. I created classes or functions that didn't work or that weren't called later in the code. I fixed this by changing the code further down to match the same classes I used at the beginning of the code.
