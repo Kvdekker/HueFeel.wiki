@@ -47,13 +47,52 @@ Then, click on the yellow key icon in the top right corner of your screen.
 
 ![Schermafbeelding 2023-10-17 121521](https://github.com/Kvdekker/HueFeel/assets/96053886/a49308d3-27e2-41aa-b540-d95144a9a494)
 
-Here's the corrected text in English:
+You will arrive on a screen where you can see your username and your personal key. Keep this information strictly to yourself. This safeguards your data from those who might misuse it. Copy the entire code provided under the Arduino section. It should look something like this: 
 
-"You will arrive on a screen where you can see your username and your personal key. Keep this information strictly to yourself. This safeguards your data from those who might misuse it. Copy the entire code provided under the Arduino section. It should look something like this: #define IO_USERNAME "YourUsername" #define IO_KEY "YourKeyCode" 
+```javascript
+#define IO_USERNAME "YourUsername" 
+#define IO_KEY "YourKeyCode" 
+```
 
-Once you've copied this code, close this window and then click on 'New Dashboard.'"
+Once you've copied this code, close this window and then click on New Dashboard. Name this dashboard according to your personal preference, add a description, and click 'Create.'
+
+![Schermafbeelding 2023-10-17 122027](https://github.com/Kvdekker/HueFeel/assets/96053886/3ae74988-7fa8-48d9-93c9-149354a306f4)
+
+Click on the dashboard you've just created. This page acts as a communicator with your Arduino board. Here, you can, for our example, connect a color picker to our RGB LED strip and change colors via the website!
+
+## Step 3: Color picker
+Click on the gear icon at the top right of the page and then select Create New Block.
+
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/9bb476cf-75cf-4340-8cc0-15e185cc4061)
+
+Click color picker.
+
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/bdb95715-620f-498d-9882-9edf208cf363)
+
+Now, we need to create a feed. This feed is used to connect the color picker to the Arduino board. Click on 'Enter New Feed Name' and fill in 'HueFeelLED.' This name will be used in the code.
+
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/bf05b8bc-48c7-4fbc-99aa-7e3b67e42673)
+
+Click on 'Next Step.' Give your color picker a name. I will be using 'Led 1' since it represents one of the four LEDs.
+
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/96fb0a89-ea93-4447-b856-734b3cf5dfaf)
+
+Click on create block and try to change the color. If the color changed, your are on the right path.
+
+Now, repeat Step 3 again. But this time, add a different number after 'HueFeelLED' and 'Led' for the color picker until you have 4 color pickers on your screen.
+
+Check if you have added 4 feeds:
+
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/9e8397eb-2edd-413f-85cb-be129ab61441)
+
+And 4 color pickers, each with different names:
+
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/4348e0bb-567f-480e-8441-c619dee102e8)
+
 
 
 ## Complications
 I didn't manage to get my other Arduino board working. I was using a USB hub. This caused everything connected to my USB hub to be recognized as a single COM port. I resolved this issue by removing my USB hub and plugging the cables directly into my PC – one into the USB-C port and the other into the USB port.
+
 I made a mistake at the beginning by not starting a new sketch and saved my work. This caused my personal work to disappear in an instant.
+
