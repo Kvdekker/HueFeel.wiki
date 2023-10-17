@@ -22,7 +22,7 @@ Open Arduino IDE and click on new sketch. This makes sure that you work from a n
 
 ![image](https://github.com/Kvdekker/HueFeel/assets/96053886/6a6d4298-eb7f-4836-8612-d93d71d8c613)
 
-Check if both of the Arduino boards are installed by clicking on the dropdown menu at the top of the screen.
+Check if both of the Arduino boards are installed by clicking on the dropdown menu at the top of the screen while having the Arduino boards connected to your pc.
 
 ![image](https://github.com/Kvdekker/HueFeel/assets/96053886/d73e15a0-8a4d-4975-87fd-89fb760cf477)
 
