@@ -89,6 +89,13 @@ And 4 color pickers, each with different names:
 
 ![image](https://github.com/Kvdekker/HueFeel/assets/96053886/4348e0bb-567f-480e-8441-c619dee102e8)
 
+If you have added everything, continue to step 4.
+
+## Step 4: Connect Arduino to Adafruit
+
+Return to your Arduino IDE file that you opened in step 1. Click on "File" -> "Examples" -> "Adafruit IO Arduino" (scroll down if needed) -> "adafruitio_14_neopixel." Click on it, and it will open a new sketch. Maximize the window for a clearer view.
+
+![image](https://github.com/Kvdekker/HueFeel/assets/96053886/2c3da813-87d9-4d0b-b0d9-d4219344604d)
 
 
 ## Complications
@@ -96,3 +103,4 @@ I didn't manage to get my other Arduino board working. I was using a USB hub. Th
 
 I made a mistake at the beginning by not starting a new sketch and saved my work. This caused my personal work to disappear in an instant.
 
+I couldn't find where to paste my personal key and Wi-Fi password. I put on my glasses because I'm visually impaired and saw a tab right next to the tab I'm working in, which is named Config.h.
